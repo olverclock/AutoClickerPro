@@ -1,0 +1,11 @@
+# Auto Clicker Pro + Macro Recorder
+# Requisitos Python 3.8+
+
+# Controle de teclado global (hotkeys F3/F4)
+keyboard==0.13.5
+
+# Controle de mouse e teclado (automação)
+pynput==1.7.6
+
+# GUI já incluída no Python
+# tkinter (built-in)
